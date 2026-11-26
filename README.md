@@ -14,7 +14,7 @@ You must beat your **Final Floor**
 
 ### Character Related
 - All Sinners
-- All Sins (status effects)
+- All Sins Keywords
 - Ego slots
 > Optional Sinner Key (OP ID that may be too easy to obtain)
 - Mao Faust Key
